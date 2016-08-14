@@ -1,4 +1,4 @@
-#Optimized C  
+#Optimized C++
 ##Index
 
 * [Ch01_04](https://github.com/xtozero/OptimizedCplusplusStudy/wiki/Ch01_04)
