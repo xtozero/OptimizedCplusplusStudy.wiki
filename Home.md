@@ -12,3 +12,5 @@
 * [Ch10_11](https://github.com/xtozero/OptimizedCplusplusStudy/wiki/Ch10_11)
 
 * [Ch12](https://github.com/xtozero/OptimizedCplusplusStudy/wiki/Ch12)
+
+* [Ch13](https://github.com/xtozero/OptimizedCplusplusStudy/wiki/Ch13)
