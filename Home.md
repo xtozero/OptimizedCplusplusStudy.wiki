@@ -32,3 +32,4 @@
  > Ch.12 Optimize Concurrency
 
 * [Ch13](https://github.com/xtozero/OptimizedCplusplusStudy/wiki/Ch13)
+ > CH.13 Optimize Memory Management
